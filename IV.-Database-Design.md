@@ -1,0 +1,3 @@
+![ER_diagram](uploads/44f93600818fec7fcf24c42683cfe474/ER_diagram.png)The ER Diagram is drawn based on the requirement of the project. We have 5 major components: Student, Lecturer, Material (in implementation it becomes CourseContent), Exercise and Solution.   
+
+For further implementation, you can check [here](https://gitlab.com/galvdat/vgu_tinyprojects/pe2023/vgupe2023_team2/-/tree/main/server/src/api/model)
